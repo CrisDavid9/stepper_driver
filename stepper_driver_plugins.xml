@@ -1,0 +1,15 @@
+<library path="stepper_hardware">
+  <class name="stepper_driver/StepperHardware"
+         type="stepper_driver::StepperHardware"
+         base_class_type="hardware_interface::SystemInterface">
+    <description></description>
+  </class>
+</library>
+
+<library path="stepper_controller">
+  <class name="stepper_controller/StepBounceController"
+         type="stepper_controller::StepBounceController"
+         base_class_type="controller_interface::ControllerInterface">
+    <description></description>
+  </class>
+</library>
